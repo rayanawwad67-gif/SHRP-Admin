@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deep Town Rules</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: #020b1d;
+      font-family: Tahoma, sans-serif;
+    }
+
+    .card {
+      background: #071a3a;
+      border: 1px solid #0e2d63;
+      box-shadow: 0 0 20px rgba(0, 102, 255, 0.08);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0 25px rgba(0, 102, 255, 0.2);
+    }
+
+    .title-line {
+      width: 100%;
+      height: 1px;
+      background: rgba(255,255,255,0.08);
+      margin: 12px 0 18px;
+    }
+
+    .glow-red {
+      border-color: rgba(255, 60, 60, 0.4);
+      box-shadow: 0 0 20px rgba(255, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body class="text-white min-h-screen">
+
+  <!-- Navbar -->
+  <nav class="w-full border-b border-blue-900 bg-[#020817] px-10 py-4 flex items-center justify-between">
+    <div class="text-3xl font-bold tracking-wide">
+      <span class="text-white">SH</span>
+      <span class="text-blue-500">RP</span>
+    </div>
+
+    <div class="flex gap-8 text-sm text-gray-200 font-semibold">
+      <a href="#" class="hover:text-blue-400 duration-200">الرئيسية</a>
+      <a href="#" class="hover:text-blue-400 duration-200">المخالفات</a>
+    </div>
+  </nav>
+
+  <!-- Content -->
+  <div class="max-w-7xl mx-auto px-6 py-12">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Card -->
+      <div class="card rounded-2xl p-6">
+        <h2 class="text-blue-500 text-2xl font-bold text-center">مخالفات عالية الخطورة</h2>
+        <div class="title-line"></div>
+
+        <ul class="space-y-3 text-gray-200 text-sm leading-7">
+          <li>◆ القتل العشوائي (RDM)</li>
+          <li>◆ الاستفزاز بالأمنة أو التهديد</li>
+          <li>◆ تخريب سيناريو قائم</li>
+          <li>◆ طلق عشوائي</li>
+          <li>◆ سرقة بالأمانة</li>
+        </ul>
+
+        <div class="bg-[#0a2452] rounded-xl mt-8 p-4 text-center text-sm">
+          <p class="font-bold mb-2">المحاسبة:</p>
+          <p>1: 3 أيام | 2: أسبوع | 3: أسبوعين</p>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="card rounded-2xl p-6">
+        <h2 class="text-blue-500 text-2xl font-bold text-center">التلاعب والعدالة</h2>
+        <div class="title-line"></div>
+
+        <ul class="space-y-3 text-gray-200 text-sm leading-7">
+          <li>◆ إعدام بدون ثلاث أدلة</li>
+          <li>◆ السب (يا حمار، كلب..)</li>
+          <li>◆ استعمال الثغرات</li>
+          <li>◆ تحلل أثناء السيناريو</li>
+          <li>◆ نقل أموال بين الشخصيات</li>
+          <li>◆ تخريب بالمناطق الآمنة</li>
+        </ul>
+
+        <div class="bg-[#0a2452] rounded-xl mt-8 p-4 text-center text-sm">
+          <p class="font-bold mb-2">المحاسبة:</p>
+          <p>1: 3 أيام | 2: أسبوع | 3: أسبوعين</p>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="card rounded-2xl p-6">
+        <h2 class="text-blue-500 text-2xl font-bold text-center">جودة الرول بلاي</h2>
+        <div class="title-line"></div>
+
+        <ul class="space-y-3 text-gray-200 text-sm leading-7">
+          <li>◆ عدم تقدير الحياة (NVL)</li>
+          <li>◆ محاولة خطف غير واقعية</li>
+          <li>◆ ربط مواضيع خارج الرول</li>
+          <li>◆ مقاومة شخصين أو أكثر</li>
+          <li>◆ إهانة جثة</li>
+           <li>◆ افتعال فايت بدون سبب</li>
+        </ul>
+
+        <div class="bg-[#0a2452] rounded-xl mt-8 p-4 text-center text-sm">
+          <p class="font-bold mb-2">المحاسبة:</p>
+          <p>1: يوم | 2: 3 أيام | 3: أسبوع</p>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="card rounded-2xl p-6">
+        <h2 class="text-blue-500 text-2xl font-bold text-center">عرقلة اللعب</h2>
+        <div class="title-line"></div>
+
+        <ul class="space-y-3 text-gray-200 text-sm leading-7">
+          <li>◆ الصدم العشوائي (VDM)</li>
+          <li>◆ تهريب أشخاص لا تعرفهم</li>
+          <li>◆ إهانة مسقط</li>
+          <li>◆ تحريك جثة</li>
+          <li>◆ التحدث أثناء التفتيش</li>
+          <li>◆ تعطيل عمل الرقابة</li>
+        </ul>
+
+        <div class="bg-[#0a2452] rounded-xl mt-8 p-4 text-center text-sm">
+          <p class="font-bold mb-2">المحاسبة:</p>
+          <p>1: 3 أيام | 2: أسبوع</p>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="card rounded-2xl p-6">
+        <h2 class="text-blue-500 text-2xl font-bold text-center">مخالفات عامة</h2>
+        <div class="title-line"></div>
+
+        <ul class="space-y-3 text-gray-200 text-sm leading-7">
+          <li>◆ التحدث خارج الرول (برفع فيك)</li>
+          <li>◆ تشويه محتوى الرول بلاي</li>
+          <li>◆ طلق وهو يسوق</li>
+          <li>◆ كلبشة في مناطق محصنة</li>
+          <li>◆ ذكر سيرفرات أخرى</li>
+          <li>◆ لبس ملابس حكومية</li>
+        </ul>
+
+        <div class="bg-[#0a2452] rounded-xl mt-8 p-4 text-center text-sm">
+          <p class="font-bold mb-2">المحاسبة:</p>
+          <p>1: يوم | 2: 3 أيام | 3: أسبوع</p>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="card rounded-2xl p-6">
+        <h2 class="text-blue-500 text-2xl font-bold text-center">مخالفات بسيطة (منطقة آمنة)</h2>
+        <div class="title-line"></div>
+
+        <ul class="space-y-3 text-gray-200 text-sm leading-7">
+          <li>◆ ستخدام سلاح أبيض بالأمنة</li>
+          <li>◆ استخدام HOME</li>
+          <li>◆ الخروج من الرول</li>
+          <li>◆ عدم التحدث بصيغة الألم</li>
+          <li>◆ حمل سلاح بالأمنة</li>
+          <li>◆ النطح وهو حامل سلاح</li>
+        </ul>
+
+        <div class="bg-[#0a2452] rounded-xl mt-8 p-4 text-center text-sm">
+          <p class="font-bold mb-2">المحاسبة:</p>
+          <p>تحذير → 6 ساعات → يوم</p>
+        </div>
+      </div>
+
+      <!-- Ban Card -->
+      <div class="card glow-red rounded-2xl p-6 lg:col-span-1">
+        <h2 class="text-red-500 text-2xl font-bold text-center">باند نهائي (دون استئناف)</h2>
+        <div class="title-line"></div>
+
+        <ul class="space-y-3 text-gray-200 text-sm leading-7">
+          <li>◆ نشر سيرفرات أخرى</li>
+          <li>◆ التحرش بجميع أنواعه</li>
+          <li>◆ الهاك </li>
+          <li>◆ القذف</li>
+          <li>◆ الألفاظ الجنسية</li>
+          <li>◆ لعن الوالدين</li>
+          <li>◆ التدبيل</li>
+        </ul>
+
+        <div class="bg-[#1b1630] rounded-xl mt-8 p-4 text-center text-sm border border-red-500/20">
+          <p class="font-bold text-red-400">العقوبة قطعية:</p>
+          <p class="mt-1">باند نهائي من السيرفر فوراً</p>
+        </div>
+      </div>
+
+      <!-- Job Card -->
+      <div class="card rounded-2xl p-6">
+        <h2 class="text-blue-500 text-2xl font-bold text-center">مخالفات مهنية</h2>
+        <div class="title-line"></div>
+
+        <ul class="space-y-3 text-gray-200 text-sm leading-7">
+          <li>◆ التلويت خارج القسم</li>
+          <li>◆ القتل في المنطقة الآمنة</li>
+          <li>◆ مخالفة قوانين السيرفر</li>
+          <li>◆ تخريب في المستشفى</li>
+          <li>◆ تقديم إهانة لمسعف أو ورشة</li>
+        </ul>
+
+        <div class="bg-[#0a2452] rounded-xl mt-8 p-4 text-center text-sm">
+          <p class="font-bold mb-2">المحاسبة:</p>
+          <p>أسبوع → أسبوعين → شهر → نهائي</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
